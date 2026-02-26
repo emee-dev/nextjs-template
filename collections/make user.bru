@@ -1,0 +1,18 @@
+meta {
+  name: make user
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{server2}}/make
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "bruno",
+    "service": "docs"
+  }
+}
