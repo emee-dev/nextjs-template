@@ -1,8 +1,8 @@
 "use client";
 
-import type { ClientSidebarItem as SidebarItem } from "@trythis/nextjs";
 import { cn } from "@/lib/utils";
 import { ItemInstance, TreeInstance } from "@headless-tree/core";
+import { ClientSidebarItem as SidebarItem } from "@trythis/nextjs";
 import { ChevronDownIcon } from "lucide-react";
 import { Slot } from "radix-ui";
 import * as React from "react";
@@ -154,7 +154,8 @@ function TreeItemLabel<T = any>({
 	return (
 		<span
 			className={cn(
-				"flex items-center gap-1 rounded-sm bg-background in-data-[drag-target=true]:bg-accent in-data-[search-match=true]:bg-blue-400/20! in-data-[selected=true]:bg-accent px-2 py-1.5 not-in-data-[folder=true]:ps-7 in-data-[selected=true]:text-accent-foreground text-sm in-focus-visible:ring-[3px] in-focus-visible:ring-ring/50 transition-colors hover:bg-accent [&_svg]:pointer-events-none [&_svg]:shrink-0",
+				// TODO explain this not-in-data-[folder=true]:ps-7x
+				"flex items-center gap-1 rounded-sm bg-background in-data-[drag-target=true]:bg-accent in-data-[search-match=true]:bg-blue-400/20! in-data-[selected=true]:bg-accent px-2 py-1.5 not-in-data-[folder=true]:ps-7x in-data-[selected=true]:text-accent-foreground text-sm in-focus-visible:ring-[3px] in-focus-visible:ring-ring/50 transition-colors hover:bg-accent [&_svg]:pointer-events-none [&_svg]:shrink-0",
 				className,
 			)}
 			data-slot="tree-item-label"

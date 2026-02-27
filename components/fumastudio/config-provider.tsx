@@ -47,11 +47,11 @@ const defaultConfig: Settings = {
 
 export function ConfigProvider(props: {
 	children: ReactNode;
-	template: Settings | null;
+	config: Settings | null;
 }) {
 	return (
 		<ConfigContext.Provider
-			value={props.template ? props.template : defaultConfig}>
+			value={props.config ? props.config : defaultConfig}>
 			{props.children}
 		</ConfigContext.Provider>
 	);
