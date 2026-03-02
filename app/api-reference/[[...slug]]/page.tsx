@@ -61,7 +61,7 @@ export default async function Page(props: PageProps) {
 				</div>
 
 				<ConfigProvider config={config}>
-					<div className="flex flex-col flex-1 gap-4 pt-24 mx-auto w-full max-w-[70rem] px-16 md:max-w-[60rem] md:px-24">
+					<div className="flex flex-col flex-1 gap-4 pt-24 mx-auto w-full max-w-[70rem] px-6 sm:px-16 md:max-w-[60rem] md:px-24">
 						{MDX}
 					</div>
 				</ConfigProvider>

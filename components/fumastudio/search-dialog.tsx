@@ -118,7 +118,7 @@ export const SearchDialog = () => {
 						/>
 					</svg>
 
-					<div className="gap-1 sm:flex">
+					<div className="gap-1 flex">
 						<kbd className="pointer-events-none flex h-5 items-center justify-center gap-1 rounded border bg-background px-1 font-sans text-[0.7rem] font-medium text-muted-foreground select-none [&_svg:not([class*='size-'])]:size-3">
 							Ctrl
 						</kbd>
